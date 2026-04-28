@@ -1,0 +1,1 @@
+ console.log("Happy New Year 2026")   //Output to console
